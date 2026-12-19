@@ -22,3 +22,13 @@ Build a full adder from two half adders and an OR gate in Logisim, and verify it
 
 ## Assumptions
 - Built from two half adders and one OR gate.
+
+## Circuit
+![Full adder](full_adder.jpeg)
+
+## Logisim truth table
+![Analyze Circuit table](full_adder_TT.jpeg)
+
+## What I learned
+- A full adder can be made from two half adders and an OR gate.
+- Reusing a subcircuit keeps the design tidy.
