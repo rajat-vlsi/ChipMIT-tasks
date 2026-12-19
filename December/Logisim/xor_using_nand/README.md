@@ -13,3 +13,9 @@ Build an XOR gate using only NAND gates in Logisim and verify it with a truth ta
 
 ## Assumptions
 - Used only 2-input NAND gates.
+
+## Circuit Diagram in Logisim
+![XOR using NAND](XOR.jpeg)
+
+## Logisim truth table
+![Analyze Circuit table](truth_table.jpeg)
